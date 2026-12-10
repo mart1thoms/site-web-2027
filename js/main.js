@@ -256,7 +256,8 @@ function initCarte() {
       const p = corps.querySelector('.resa-chargement');
       if (p) p.remove();
       // Étapes suivantes (coordonnées, paiement) : affichage complet
-      if (chargements > 1) rognage = 0;
+      // et couleurs d'origine d'AssoConnect (drapeaux du numéro de téléphone, paiement)
+      if (chargements > 1) { rognage = 0; cadre.classList.add('resa-cadre-natif'); }
       ajuster();
       corps.scrollTop = 0;
     });

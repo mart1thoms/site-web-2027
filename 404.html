@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable · Gala de l'IUT de Lille</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Gala de l'IUT de Lille">
+  <meta name="theme-color" content="#050a1f">
+  <meta property="og:title" content="Gala de l'IUT de Lille">
+  <meta property="og:description" content="Gala de l'IUT de Lille">
+  <meta property="og:image" content="https://gala-iut-lille.fr/img/logo-gala.png">
+  <link rel="icon" type="image/png" href="/img/logo-gala.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@400;600&display=swap">
+  <style>
+    :root { --fond: #050a1f; --fond-2: #0d1840; --bleu: #1b2a6b; --or: #d9b25f; --or-clair: #f1d590; --texte: #eef0f9; --doux: rgba(238, 240, 249, 0.72); }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 48px 20px 28px; text-align: center; color: var(--texte); font-family: 'Montserrat', system-ui, sans-serif;
+      background: radial-gradient(ellipse at 50% 0%, var(--bleu) 0%, var(--fond-2) 40%, var(--fond) 78%) fixed, var(--fond);
+    }
+    main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; max-width: 640px; }
+    .logo { width: min(300px, 62vw); height: auto; filter: drop-shadow(0 0 28px rgba(217, 178, 95, 0.35)); }
+    .sep { display: flex; align-items: center; gap: 14px; color: var(--or); }
+    .sep::before, .sep::after { content: ''; width: 70px; height: 1px; background: var(--or); opacity: 0.8; }
+    h1 { margin: 0; font-family: 'Cinzel', Georgia, serif; font-weight: 600; font-size: clamp(22px, 4.4vw, 34px); letter-spacing: 4px; text-transform: uppercase; color: var(--or-clair); }
+    p { margin: 0; line-height: 1.6; color: var(--doux); font-size: clamp(15px, 2.2vw, 17px); }
+    .contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 6px; }
+    .contacts a {
+      display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border: 1.5px solid rgba(217, 178, 95, 0.6); border-radius: 4px;
+      color: var(--or-clair); text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; transition: background 0.2s;
+    }
+    .contacts a:hover { background: rgba(217, 178, 95, 0.12); }
+    footer { margin-top: 40px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .partners { display: flex; gap: 22px; align-items: center; }
+    .partners img { height: 34px; width: auto; filter: brightness(0) invert(1); opacity: 0.85; }
+    footer small { color: rgba(238, 240, 249, 0.5); font-size: 12px; }
+    footer small a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="/img/logo-gala.svg" alt="Le Gala de l'IUT" width="300" height="307">
+    <div class="sep" aria-hidden="true">✦</div>
+    <h1>Page introuvable</h1>
+    <div class="contacts">
+      <a href="/">Retour à l'accueil</a>
+      <a href="https://www.instagram.com/gala_iut_lille/" target="_blank" rel="noopener">Instagram · @gala_iut_lille</a>
+      <a href="mailto:gala.iutlille@gmail.com">Nous écrire</a>
+    </div>
+  </main>
+  <footer>
+    <div class="partners">
+      <img src="/img/logo_univ_iut.png" alt="IUT · Université de Lille">
+      <img src="/img/cvec.svg" alt="Financé par la CVEC">
+    </div>
+    <small>© Association Gala de l'IUT de Lille · <a href="/mentions-legales.html">Mentions légales</a></small>
+  </footer>
+</body>
+</html>

@@ -343,6 +343,8 @@ h2 { font-family: var(--script); font-weight: 700; font-size: clamp(48px, 7vw, 7
   position: absolute; left: 0; top: 0; border: 0; transform: scale(var(--resa-k)); transform-origin: 0 0;
   filter: invert(1) sepia(0.416) saturate(3.272) hue-rotate(186.8deg) brightness(1.963) contrast(0.798); mix-blend-mode: screen;
 }
+.resa-cadre-natif { background: #fff; border-radius: 10px; }
+.resa-cadre-natif iframe { filter: none; mix-blend-mode: normal; }
 .resa-note { padding: 12px 20px; background: rgba(5, 10, 31, 0.78); font-family: var(--sans); border-top: 1px solid var(--bord); font-size: 12.5px; color: var(--texte-doux); text-align: center; }
 .resa-note a { color: var(--or-clair); }
 body.resa-ouverte { overflow: hidden; }
